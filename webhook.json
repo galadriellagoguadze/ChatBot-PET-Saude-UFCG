@@ -1,0 +1,7 @@
+{
+  "webhook": {
+    "enabled": true,
+    "url": "http://host.docker.internal:5000/webhook",
+    "events": ["MESSAGES_UPSERT"]
+  }
+}
